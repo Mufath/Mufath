@@ -35,12 +35,12 @@
 
 ### 🚀 About Me
 
-- 🎓 Information Systems student at **Airlangga University** (Unair).
-- 💻 **Software & Web Developer** passionate about building clean, performant, and reliable applications.
-- ⚙️ Currently working with and exploring **TypeScript, Python, Java, and MySQL**.
-- 🎨 Passionate about **AI integration and intuitive UI/UX design**.
-- 🐧 Linux user exploring automation, backend logic, and smart IoT solutions.
-- 💬 Let's talk about software engineering, design systems, or tech in business!
+- 🎓 Information Systems student at **Airlangga University** (Unair), Surabaya.
+- 💻 **Software & Web Developer** focused on building clean, fast, and reliable full-stack applications.
+- ⚙️ Core stack: **TypeScript, Next.js, Prisma, Python, Cloudflare Workers, and MySQL/Supabase**.
+- 🎨 Passionate about **AI agent workflows, design systems, and tactile UI/UX craft**.
+- 🐧 Linux user building automation tools, desktop utilities, and real-time IoT telemetry backends.
+- 💬 Always open to collaborating on software engineering, design systems, or applied AI!
 
 ---
 
@@ -48,7 +48,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,python,java,html,css,mysql,linux,git,github,vscode" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,tailwind,prisma,python,flask,cloudflare,supabase,mysql,swift,linux,git,github,vscode&perline=8" alt="Tech Stack" />
   </a>
 </p>
 
@@ -56,10 +56,16 @@
 
 ### 🌟 Featured Projects
 
-- 📊 **[nexora](https://github.com/Mufath/nexora)** - Business Intelligence and data analysis platform.
-- 🍃 **[UdaraJalan](https://github.com/Mufath/UdaraJalan)** - Real-time air quality tracking and mobile/IoT solution.
-- 🤖 **[Hebat-AutoSubmitter](https://github.com/Mufath/Hebat-AutoSubmitter)** - Automation tool built with TypeScript.
-- 📡 **[endus-iot-mbg](https://github.com/Mufath/endus-iot-mbg)** - IoT integration and hardware telemetry project.
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[agent-skills](https://github.com/Mufath/agent-skills)** | Modular AI agent skills for Google Antigravity, Claude Code & Codex (UI/UX craft & launch video workflows). | TypeScript · Remotion · Python | [Repo](https://github.com/Mufath/agent-skills) |
+| **[nexora](https://github.com/Mufath/nexora)** | Full-stack Business Operating System & BI platform for retail SMEs (POS, inventory, forecasting & recommendations). | Next.js 15 · Prisma · Recharts | [Live Demo](https://nexora-mufath.vercel.app) |
+| **[mymedicine-apotek](https://github.com/Mufath/mymedicine-apotek)** | Pharmacy information system with online prescription verification, walk-in POS & FEFO batch inventory. | Next.js · Prisma MySQL · Better Auth | [Live Demo](https://mymedicine-apotek.vercel.app) |
+| **[Hebat-AutoSubmitter](https://github.com/Mufath/Hebat-AutoSubmitter)** | *SubSecond* — Serverless zero-browser Moodle assignment auto-submitter engineered for ~250ms execution. | Cloudflare Workers · Durable Objects · TS | [Live Demo](https://hebat-submitter.mufath04.workers.dev) |
+| **[endus-iot-mbg](https://github.com/Mufath/endus-iot-mbg)** | *NutriGuard MBG* — Real-time IoT food safety & spoilage telemetry backend with embedded MQTT broker. | ESP32 · Aedes MQTT · WebSocket · Prisma | [Live API](https://endus-psi.vercel.app) |
+| **[antigravity-local-themes](https://github.com/Mufath/antigravity-local-themes)** | Offline animated theme mod for Google Antigravity desktop via Sidecar Plugin or SHA-256 verified ASAR patch. | Node.js · Electron · Canvas | [Repo](https://github.com/Mufath/antigravity-local-themes) |
+
+Also building: **[UdaraJalan](https://github.com/Mufath/UdaraJalan)** (SwiftUI + MapLibre clean-mobility air quality platform · [Prototype](https://udarajalan.vercel.app)), **[rankhub](https://github.com/Mufath/rankhub)** (modular leaderboard & priority queue API · [Demo](https://rankhub-alpha.vercel.app)), and **[SerbaBisa](https://github.com/Mufath/SerbaBisa)** (offline-first 12-module Python/PyWebView desktop toolkit).
 
 ---
 <p align="center">
