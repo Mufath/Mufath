@@ -1,13 +1,13 @@
 {
   "level": 3,
   "xp": 90,
-  "moisture": 10,
+  "moisture": 0,
   "health": "layu",
   "total_waterings": 7,
-  "last_known_views": 141,
+  "last_known_views": 142,
   "last_watered_at": "2026-12-19T16:45:17Z",
   "last_watered_by": "Mufath",
-  "last_decay_date": "2026-12-20",
+  "last_decay_date": "2026-12-21",
   "recent_waterers": [
     {
       "user": "Mufath",
