@@ -1,13 +1,13 @@
 {
   "level": 3,
   "xp": 105,
-  "moisture": 25,
-  "health": "haus",
+  "moisture": 10,
+  "health": "layu",
   "total_waterings": 8,
-  "last_known_views": 143,
+  "last_known_views": 146,
   "last_watered_at": "2026-12-23T16:54:37Z",
   "last_watered_by": "Mufath",
-  "last_decay_date": "2026-12-23",
+  "last_decay_date": "2026-12-24",
   "recent_waterers": [
     {
       "user": "Mufath",
@@ -50,8 +50,6 @@
       "xp_gained": 10
     }
   ],
-  "user_cooldowns": {
-    "mufath": "2026-12-23T16:54:37Z"
-  },
+  "user_cooldowns": {},
   "created_at": "2026-11-19T16:51:27Z"
 }
