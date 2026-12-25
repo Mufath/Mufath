@@ -4,10 +4,10 @@
   "moisture": 0,
   "health": "layu",
   "total_waterings": 8,
-  "last_known_views": 146,
+  "last_known_views": 147,
   "last_watered_at": "2026-12-23T16:54:37Z",
   "last_watered_by": "Mufath",
-  "last_decay_date": "2026-12-25",
+  "last_decay_date": "2026-12-26",
   "recent_waterers": [
     {
       "user": "Mufath",
