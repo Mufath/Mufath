@@ -1,14 +1,19 @@
 {
-  "level": 3,
-  "xp": 150,
-  "moisture": 45,
+  "level": 4,
+  "xp": 160,
+  "moisture": 70,
   "health": "segar",
-  "total_waterings": 11,
-  "last_known_views": 167,
-  "last_watered_at": "2026-12-29T05:19:16Z",
+  "total_waterings": 12,
+  "last_known_views": 170,
+  "last_watered_at": "2026-12-30T16:40:16Z",
   "last_watered_by": "Mufath",
   "last_decay_date": "2026-12-30",
   "recent_waterers": [
+    {
+      "user": "Mufath",
+      "at": "2026-12-30T16:40:16Z",
+      "xp_gained": 10
+    },
     {
       "user": "Mufath",
       "at": "2026-12-29T05:19:16Z",
@@ -53,13 +58,10 @@
       "user": "Mufath",
       "at": "2026-11-21T12:17:22Z",
       "xp_gained": 10
-    },
-    {
-      "user": "Mufath",
-      "at": "2026-11-20T00:32:01Z",
-      "xp_gained": 10
     }
   ],
-  "user_cooldowns": {},
+  "user_cooldowns": {
+    "mufath": "2026-12-30T16:40:16Z"
+  },
   "created_at": "2026-11-19T16:51:27Z"
 }
